@@ -1,0 +1,104 @@
+{
+  "site": {
+    "name": "Tutto Calcio",
+    "subName": "Espresso Bar & Cafe",
+    "phone": "(718) 767-4444",
+    "address": "12-44 Clintonville St, Whitestone, NY 11357",
+    "instagram": "https://instagram.com/tuttocalcioespressobar",
+    "orderLinks": [
+      { "label": "Direct Order", "url": "https://tuttocalcioespressobar.direct-ordering.com/order-now" },
+      { "label": "Toast", "url": "https://tuttocalcioespressobar.toast.site/order" },
+      { "label": "Slice", "url": "https://www.tuttocalcioespressobarny.com/" }
+    ],
+    "hours": [
+      { "day": "Mon – Fri", "time": "6:30 AM – 6:00 PM" },
+      { "day": "Sat – Sun", "time": "7:00 AM – 5:00 PM" }
+    ]
+  },
+  "hero": {
+    "eyebrow": "Whitestone, Queens",
+    "headline": "Espresso with the soul of the pitch",
+    "subhead": "Real Italian espresso, pastries baked fresh every morning, and the best seat in the house for every match.",
+    "heroImage": "https://images.unsplash.com/photo-1769259614936-18cf38911b60?q=80&w=1920&auto=format&fit=crop",
+    "ctaLabel": "View the Menu",
+    "ctaUrl": "/menu"
+  },
+  "categories": [
+    {
+      "name": "Espresso Bar",
+      "description": "Traditional Italian roast, pulled all day",
+      "image": "https://images.unsplash.com/photo-1769259614936-18cf38911b60?q=80&w=900&auto=format&fit=crop",
+      "link": "/menu"
+    },
+    {
+      "name": "Pastry",
+      "description": "Baked fresh, every single morning",
+      "image": "https://images.unsplash.com/photo-1675125530909-15213f01a9e1?q=80&w=900&auto=format&fit=crop",
+      "link": "/menu"
+    },
+    {
+      "name": "Panini & Pizzette",
+      "description": "Upscale, simple, unmistakably Italian",
+      "image": "https://images.unsplash.com/photo-1762943483387-e9fb0ada8d53?q=80&w=900&auto=format&fit=crop",
+      "link": "/menu"
+    }
+  ],
+  "about": {
+    "heading": "Hospitality is an art",
+    "body": "At Tutto Calcio, we believe true hospitality is an art. Every visit is treated with the warmth and attention to detail that defines Italy's most iconic cafés. Our mission is simple: offer a daily escape inspired by the flavors, traditions, and timeless spirit of Italy.",
+    "quote": "This is not fast casual — this is curated Italian hospitality.",
+    "image": "https://images.unsplash.com/photo-1762943483387-e9fb0ada8d53?q=80&w=1200&auto=format&fit=crop",
+    "stats": [
+      { "value": "6+", "label": "Years in Whitestone" },
+      { "value": "100%", "label": "Italian Espresso" }
+    ]
+  },
+  "matchday": {
+    "heading": "Every match has a home",
+    "body": "Screens on, espresso in hand, the best crowd in the neighborhood. From Serie A to the World Cup, you won't miss a single goal at Tutto Calcio.",
+    "image": "https://images.unsplash.com/photo-1759156207851-ff2c0a158797?q=80&w=1600&auto=format&fit=crop"
+  },
+  "testimonials": [
+    { "quote": "Every espresso here tastes like it was pulled in Rome. It's become part of my morning, non-negotiable.", "author": "Marco T., Whitestone" },
+    { "quote": "The only place in the neighborhood that gets both the coffee and the football right.", "author": "Sofia R., Bayside" },
+    { "quote": "Warm, unpretentious, and the cornetti are the real thing. We come every weekend.", "author": "Daniel P., Regular since 2021" }
+  ],
+  "menu": {
+    "categories": [
+      {
+        "id": "cafe",
+        "name": "Espresso Bar",
+        "items": [
+          { "number": 1, "name": "Espresso", "description": "Double shot, traditional Italian roast", "price": "3.50" },
+          { "number": 4, "name": "Cappuccino", "description": "Classic textured milk foam", "price": "4.75" },
+          { "number": 7, "name": "Caffè Latte", "description": "Smooth, creamy, finished with latte art", "price": "5.00" },
+          { "number": 9, "name": "Affogato", "description": "Vanilla gelato drowned in espresso", "price": "6.50" }
+        ]
+      },
+      {
+        "id": "pastry",
+        "name": "Pastry",
+        "items": [
+          { "number": 10, "name": "Cornetto", "description": "Italian croissant filled with cream or Nutella", "price": "4.25" },
+          { "number": 11, "name": "Sicilian Cannoli", "description": "Sweet ricotta, pistachio, and chocolate", "price": "5.50" },
+          { "number": 12, "name": "Sfogliatella", "description": "Crisp layers filled with spiced ricotta", "price": "5.00" }
+        ]
+      },
+      {
+        "id": "savory",
+        "name": "Panini & Pizzette",
+        "items": [
+          { "number": 22, "name": "Prosciutto e Mozzarella Panino", "description": "Prosciutto di Parma, fresh mozzarella, arugula", "price": "11.50" },
+          { "number": 23, "name": "Pizzetta Margherita", "description": "San Marzano tomato, mozzarella, basil", "price": "9.50" },
+          { "number": 24, "name": "Arancini", "description": "Fried risotto balls, cheese pull guaranteed", "price": "8.00" }
+        ]
+      }
+    ]
+  },
+  "gallery": [
+    "https://images.unsplash.com/photo-1769259614936-18cf38911b60?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1762943483387-e9fb0ada8d53?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1675125530909-15213f01a9e1?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1759156207851-ff2c0a158797?q=80&w=800&auto=format&fit=crop"
+  ]
+}
